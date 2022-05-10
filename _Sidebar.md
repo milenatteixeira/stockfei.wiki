@@ -7,11 +7,8 @@
 
   <details>
     <summary>Casos de Uso</summary>
-    [Diagrama]()
-    
       <details>
         <summary>Especificações</summary>
-        [UC001]()
       </details>
   </details>
 </details>
