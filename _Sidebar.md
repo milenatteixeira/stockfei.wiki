@@ -32,7 +32,7 @@
   <summary>DealBroker</summary>
   
   ### Casos de Uso
-  - [Diagrama de Casos de Uso]()
+  - [Diagrama de Casos de Uso](https://github.com/milenatteixeira/stockfei/wiki/Dealbroker-%7C-Casos-de-Usos)
 
   ### Especificações
   - [Especificação | UC001]()
