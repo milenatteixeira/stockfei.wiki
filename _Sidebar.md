@@ -6,26 +6,26 @@
   <summary>HomeBroker</summary>
   
   ### Casos de Uso
-  [Diagrama de Casos de Uso]()
+  - [Diagrama de Casos de Uso]()
 
   ### Especificações
-  [Especificação | UC001]()
-  [Especificação | UC002]()
+  - [Especificação | UC001]()
+  - [Especificação | UC002]()
   
   ### Diagrama de Classe
-  [Diagrama de Classe]()
+  - [Diagrama de Classe]()
 
   ### Diagramas de Sequência
-  [Sequência | UC001]()
-  [Sequência | UC002]()
+  - [Sequência | UC001]()
+  - [Sequência | UC002]()
 
   ### Diagramas de Estados
-  [Estados | ]()
-  [Estados | ]()
+  - [Estados | ]()
+  - [Estados | ]()
 
   ### Diagrama de Atividades
-  [Atividades | ]()
-  [Atividades | ]()
+  - [Atividades | ]()
+  - [Atividades | ]()
 </details>
 
 <details>
