@@ -30,7 +30,26 @@
 
 <details>
   <summary>DealBroker</summary>
-  <details>
-  <summary>Casos de Uso</summary>
-  </details>
+  
+  ### Casos de Uso
+  - [Diagrama de Casos de Uso]()
+
+  ### Especificações
+  - [Especificação | UC001]()
+  - [Especificação | UC002]()
+  
+  ### Diagrama de Classe
+  - [Diagrama de Classe]()
+
+  ### Diagramas de Sequência
+  - [Sequência | UC001]()
+  - [Sequência | UC002]()
+
+  ### Diagramas de Estados
+  - [Estados | ]()
+  - [Estados | ]()
+
+  ### Diagrama de Atividades
+  - [Atividades | ]()
+  - [Atividades | ]()
 </details>
