@@ -6,7 +6,7 @@
   <summary>HomeBroker</summary>
   
   ### Casos de Uso
-  - [Diagrama de Casos de Uso]()
+  - [Diagrama de Casos de Uso](https://github.com/milenatteixeira/stockfei/wiki/Homebroker--%7C-Casos-de-Uso)
 
   ### Especificações
   - [Especificação | UC001]()
