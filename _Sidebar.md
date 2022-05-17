@@ -37,9 +37,14 @@
   ### Especificações
   - [Especificação | UC001 - Entrega Ações]()
   - [Especificação | UC002 - Disponibiliza Ações]()
-  - [Especificação | UC002 - Disponibiliza Ações]()
-  - [Especificação | UC002 - Disponibiliza Ações]()
-  - [Especificação | UC002 - Disponibiliza Ações]()
+  - [Especificação | UC003 - Disponibiliza Ações]()
+  - [Especificação | UC004 - Disponibiliza Ações]()
+  - [Especificação | UC005 - Disponibiliza Ações]()
+  - [Especificação | UC006 - Disponibiliza Ações]()
+  - [Especificação | UC007 - Disponibiliza Ações]()
+  - [Especificação | UC008 - Disponibiliza Ações]()
+  - [Especificação | UC009 - Disponibiliza Ações]()
+
   
   ### Diagrama de Classe
   - [Diagrama de Classe]()
