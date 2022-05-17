@@ -6,14 +6,16 @@
   
   ### Atores do sistema:
   * Market:
+  * Empresa:
 
   ### Casos de uso:
-  * UC001 - Disponibiliza Ações: funcionalidade na qual o sistema irá disponibilizar as ações disponíveis para o Market.
-  * UC002 - Realiza Abertura do Pregão: funcionalidade na qual efetivamente estará sendo executado o serviço contratado.
-  * UC003 - Realiza Ordem de Compra (OC): funcionalidade na qual o cliente irá fazer o pagamento do serviço contratado.
-  * UC004 - Realiza Ordem de Venda (OV): funcionalidade na qual o cliente deverá executar ao finalizar o serviço e o pagamento, avaliando o serviço com o objetivo de criar um histórico.
-  * UC005 - Realiza Fechamento do Pregão: funcionalidade que será utilizada pelo caso de uso que realiza o pagamento, para que seja externalizada a responsabilidade do gerenciamento dos meios de pagamento que o usuário poderá escolher.
-  * UC006 - Gera Relatório Consolidado: funcionalidade que servirá para que o usuário possa se autenticar ao sistema utilizando credenciais como nome de usuário e senha, para que possa utilizar o sistema.
-  * UC007 - Gera Relatório Geral: funcionalidade na qual o usuário autorizará o prestador a iniciar e encerrar a realização dos serviços.
-  * UC008 - Valida Usuário: funcionalidade opcional na qual o usuário poderá optar ao não concordar com a execução do serviço solicitado.
+  * UC001 - Entrega Ações: funcionalidade na qual o sistema irá receber as ações disponíveis de uma empresa.
+  * UC002 - Disponibiliza Ações: funcionalidade na qual o sistema irá disponibilizar as ações disponíveis para o market.
+  * UC003 - Realiza Abertura do Pregão: funcionalidade na qual o sistema abrirá um pregão para que o market possa autorizar que os acionistas possam fazer suas negociações.
+  * UC004 - Realiza Ordem de Compra (OC): funcionalidade na qual o sistema irá realizar a ordem de compra recebida do market.
+  * UC005 - Valida Usuário: funcionalidade na qual o sistema irá validar se o usuário que solicitou a ordem tem conta em algum outro market.
+  * UC006 - Realiza Ordem de Venda (OV): funcionalidade na qual o sistema irá realizar a ordem de venda recebida do market.
+  * UC007 - Realiza Fechamento do Pregão: funcionalidade na qual o sistema fechará o período do pregão vigente, fazendo com que não ocorram mais negociações.
+  * UC008 - Gera Relatório Consolidado: funcionalidade que o sistema extrairá todos as informações referentes a um pregão.
+  * UC009 - Gera Relatório Geral: funcionalidade que o sistema extrairá todos as informações referentes a 10 ou mais pregões.
 </details>
