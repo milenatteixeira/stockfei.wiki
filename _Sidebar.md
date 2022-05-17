@@ -50,15 +50,15 @@
   - [Diagrama de Classe]()
 
   ### Diagramas de Sequência
-  - [Sequência| UC001 - Entrega Ações]()
-  - [Sequência| UC002 - Disponibiliza Ações]()
-  - [Sequência| UC003 - Realiza Abertura do Pregão]()
-  - [Sequência| UC004 - Realiza Ordem de Compra (OC)]()
-  - [Sequência| UC005 - Valida Usuário]()
-  - [Sequência| UC006 - Realiza Ordem de Venda (OV)]()
-  - [Sequência| UC007 - Realiza Fechamento do Pregão]()
-  - [Sequência| UC008 - Gera Relatório Consolidado]()
-  - [Sequência| UC009 - Gera Relatório Geral]()
+  - [Sequência | UC001 - Entrega Ações]()
+  - [Sequência | UC002 - Disponibiliza Ações]()
+  - [Sequência | UC003 - Realiza Abertura do Pregão]()
+  - [Sequência | UC004 - Realiza Ordem de Compra (OC)]()
+  - [Sequência | UC005 - Valida Usuário]()
+  - [Sequência | UC006 - Realiza Ordem de Venda (OV)]()
+  - [Sequência | UC007 - Realiza Fechamento do Pregão]()
+  - [Sequência | UC008 - Gera Relatório Consolidado]()
+  - [Sequência | UC009 - Gera Relatório Geral]()
 
   ### Diagramas de Estados
   - [Estados | ]()
