@@ -37,21 +37,28 @@
   ### Especificações
   - [Especificação | UC001 - Entrega Ações]()
   - [Especificação | UC002 - Disponibiliza Ações]()
-  - [Especificação | UC003 - Disponibiliza Ações]()
-  - [Especificação | UC004 - Disponibiliza Ações]()
-  - [Especificação | UC005 - Disponibiliza Ações]()
-  - [Especificação | UC006 - Disponibiliza Ações]()
-  - [Especificação | UC007 - Disponibiliza Ações]()
-  - [Especificação | UC008 - Disponibiliza Ações]()
-  - [Especificação | UC009 - Disponibiliza Ações]()
+  - [Especificação | UC003 - Realiza Abertura do Pregão]()
+  - [Especificação | UC004 - Realiza Ordem de Compra (OC)]()
+  - [Especificação | UC005 - Valida Usuário]()
+  - [Especificação | UC006 - Realiza Ordem de Venda (OV)]()
+  - [Especificação | UC007 - Realiza Fechamento do Pregão]()
+  - [Especificação | UC008 - Gera Relatório Consolidado]()
+  - [Especificação | UC009 - Gera Relatório Geral]()
 
   
   ### Diagrama de Classe
   - [Diagrama de Classe]()
 
   ### Diagramas de Sequência
-  - [Sequência | UC001]()
-  - [Sequência | UC002]()
+  - [Sequência| UC001 - Entrega Ações]()
+  - [Sequência| UC002 - Disponibiliza Ações]()
+  - [Sequência| UC003 - Realiza Abertura do Pregão]()
+  - [Sequência| UC004 - Realiza Ordem de Compra (OC)]()
+  - [Sequência| UC005 - Valida Usuário]()
+  - [Sequência| UC006 - Realiza Ordem de Venda (OV)]()
+  - [Sequência| UC007 - Realiza Fechamento do Pregão]()
+  - [Sequência| UC008 - Gera Relatório Consolidado]()
+  - [Sequência| UC009 - Gera Relatório Geral]()
 
   ### Diagramas de Estados
   - [Estados | ]()
