@@ -35,8 +35,11 @@
   - [Diagrama de Casos de Uso](https://github.com/milenatteixeira/stockfei/wiki/Dealbroker-%7C-Casos-de-Usos)
 
   ### Especificações
-  - [Especificação | UC001]()
-  - [Especificação | UC002]()
+  - [Especificação | UC001 - Entrega Ações]()
+  - [Especificação | UC002 - Disponibiliza Ações]()
+  - [Especificação | UC002 - Disponibiliza Ações]()
+  - [Especificação | UC002 - Disponibiliza Ações]()
+  - [Especificação | UC002 - Disponibiliza Ações]()
   
   ### Diagrama de Classe
   - [Diagrama de Classe]()
