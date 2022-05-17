@@ -5,8 +5,8 @@
   <summary>Dicionário de Dados:</summary>
   
   ### Atores do sistema:
-  * Market:
-  * Empresa:
+  * Market: sistema no qual as negociações de fato acontecem, seja de empresa para acionista ou de acionista a acionista, de acordo com as necessidades.
+  * Empresa: se refere a empresa que abrirá seu capital e disponibilizará uma quantidade de ações a um valor para que sejam compradas.
 
   ### Casos de uso:
   * UC001 - Entrega Ações: funcionalidade na qual o sistema irá receber as ações disponíveis de uma empresa.
