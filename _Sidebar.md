@@ -35,15 +35,15 @@
   - [Diagrama de Casos de Uso](https://github.com/milenatteixeira/stockfei/wiki/Dealbroker-%7C-Casos-de-Usos)
 
   ### Especificações
-  - [Especificação | UC001 - Entrega Ações]()
-  - [Especificação | UC002 - Disponibiliza Ações]()
-  - [Especificação | UC003 - Realiza Abertura do Pregão]()
-  - [Especificação | UC004 - Realiza Ordem de Compra (OC)]()
-  - [Especificação | UC005 - Valida Usuário]()
-  - [Especificação | UC006 - Realiza Ordem de Venda (OV)]()
-  - [Especificação | UC007 - Realiza Fechamento do Pregão]()
-  - [Especificação | UC008 - Gera Relatório Consolidado]()
-  - [Especificação | UC009 - Gera Relatório Geral]()
+  - [Especificação | UC001 - Entrega Ações](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001---Entrega-A%C3%A7%C3%B5es)
+  - [Especificação | UC002 - Disponibiliza Ações](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002---Disponibiliza-A%C3%A7%C3%B5es)
+  - [Especificação | UC003 - Realiza Abertura do Pregão](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003---Realiza-Abertura-do-Preg%C3%A3o)
+  - [Especificação | UC004 - Realiza Ordem de Compra (OC)](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004---Realiza-Ordem-de-Compra-(OC))
+  - [Especificação | UC005 - Valida Usuário](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC005---Valida-Usu%C3%A1rio)
+  - [Especificação | UC006 - Realiza Ordem de Venda (OV)](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006---Realiza-Ordem-de-Venda-(OV))
+  - [Especificação | UC007 - Realiza Fechamento do Pregão](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007---Realiza-Fechamento-do-Preg%C3%A3o)
+  - [Especificação | UC008 - Gera Relatório Consolidado](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC008---Gera-Relat%C3%B3rio-Consolidado)
+  - [Especificação | UC009 - Gera Relatório Geral](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC009---Gera-Relat%C3%B3rio-Geral)
 
   
   ### Diagrama de Classe
