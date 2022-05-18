@@ -9,7 +9,7 @@
   * Empresa: se refere a empresa que abrirá seu capital e disponibilizará uma quantidade de ações a um valor para que sejam compradas.
 
   ### Casos de uso:
-  * UC001 - Entrega Ações: funcionalidade na qual o sistema irá receber as ações disponíveis de uma empresa.
+  * UC001 - Recebe Ações: funcionalidade na qual o sistema irá receber as ações disponíveis de uma empresa.
   * UC002 - Disponibiliza Ações: funcionalidade na qual o sistema irá disponibilizar as ações disponíveis para o market.
   * UC003 - Realiza Abertura do Pregão: funcionalidade na qual o sistema abrirá um pregão para que o market possa autorizar que os acionistas possam fazer suas negociações.
   * UC004 - Realiza Ordem de Compra (OC): funcionalidade na qual o sistema irá realizar a ordem de compra recebida do market.
