@@ -35,7 +35,7 @@
   - [Diagrama de Casos de Uso](https://github.com/milenatteixeira/stockfei/wiki/Dealbroker-%7C-Casos-de-Usos)
 
   ### Especificações
-  - [Especificação | UC001 - Entrega Ações](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001---Entrega-A%C3%A7%C3%B5es)
+  - [Especificação | UC001 - Recebe Ações](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001---Recebe-A%C3%A7%C3%B5es)
   - [Especificação | UC002 - Disponibiliza Ações](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002---Disponibiliza-A%C3%A7%C3%B5es)
   - [Especificação | UC003 - Realiza Abertura do Pregão](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003---Realiza-Abertura-do-Preg%C3%A3o)
   - [Especificação | UC004 - Realiza Ordem de Compra (OC)](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004---Realiza-Ordem-de-Compra-(OC))
