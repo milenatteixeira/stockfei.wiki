@@ -5,7 +5,7 @@
 | Identificador | UC001 |
 | Atores | Principal: Empresa|
 | Sumário | Realiza a entrega das ações ao sistema |
-| Complexidade | Baixa |
+| Complexidade | Média |
 | Pré-Condições | O sistema deve disponibilizar uma plataforma para a empresa disponibilizar suas ações e o valor delas |
 | Pós-Condições | O sistema deve armazenar as informações das ações e disponibiliza-las para o Market posteriormente |
 | Ponto de Inclusão | Não há |
