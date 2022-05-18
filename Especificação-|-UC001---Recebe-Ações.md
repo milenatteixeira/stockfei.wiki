@@ -3,12 +3,12 @@
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC001 |
-| Atores | Principal: Cliente|
-| Sumário | Realizar agendamento de um serviço |
+| Atores | Principal: Empresa|
+| Sumário | Realiza a entrega das ações ao sistema |
 | Complexidade | Baixa |
-| Pré-Condições | O sistema deve exibir o campo de pesquisa de serviços e o formulário de agendamento e o usuário deve estar logado|
-| Pós-Condições | O sistema deve armazenar as informações do agendamento, notificar o cliente e o prestador de serviço |
-| Ponto de Inclusão | UC006 - Autenticar Usuário. |
+| Pré-Condições | O sistema deve disponibilizar uma plataforma para a empresa disponibilizar suas ações e o valor delas |
+| Pós-Condições | O sistema deve armazenar as informações das ações e disponibiliza-las para o Market posteriormente |
+| Ponto de Inclusão | Não há |
 | Ponto de Extensão | Não há |
 
 --------------------------
@@ -16,28 +16,24 @@
 
 **Fluxo Principal**
 <pre>
-1. O cliente busca pelo serviço desejado.
-2. O sistema exibe o formulário de agendamento.
-3. O cliente preenche o formulário com as informações necessárias.
-4. O sistema informa que há disponibilidade de agendamento e solicita a confirmação.
-5. O cliente confirma o agendamento.
-6. O sistema armazena as informações do agendamento.
-7. O sistema notifica o cliente e o prestador de serviço.
+1. A empresa abre o capital e divide o valor em uma quantidade de ações.
+2. A empresa disponibiliza a quantidade de ações e o valor delas para o sistema.
+3. O sistema armazena as ações e solicita um código para a ação da empresa.
+4. A empresa disponibiliza o código.
+5. O sistema valida se o código contém quatro letras e um dígito.
+6. O sistema armazena as informações da ação e notifica a empresa.
 </pre>
 
 **Fluxo Alternativo**
 <pre>
-2b. Serviço inexistente
-2b1. O sistema informa que o serviço buscado não existe no sistema.
-2b2. Retorna ao passo 3 do fluxo principal.
-
-4b. Serviço indisponível
-4b1. O sistema informa que não há disponibilidade de agendamento e solicita novas informações.
-4b2. Retorna ao passo 5 do fluxo principal.
+5b. A empresa não disponibiliza um código válido.
+5b1. O sistema informa quais são os erros no código e solicita uma nova tentativa.
+5b2. Retorna ao passo 4 do fluxo principal.
 </pre>
 
 **Fluxo de Exceção**
 <pre>
-5b. O cliente não confirma o agendamento.
-5b1. Retorna ao passo 2 do fluxo principal.
+3b. Sistema Não Armazena
+3b1. O sistema não armazena as informações.
+3b2. Retorna ao passo 2 do fluxo principal.
 </pre>
