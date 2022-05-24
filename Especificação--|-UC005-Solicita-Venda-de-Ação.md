@@ -22,7 +22,7 @@ Made By: Marcella Costa <br>
 4. O sistema salva essas informações;
 5. Sistema envia solicitação ao Dealbroker;
 6. Sistema avisa ao Investidor que a ação dele foi vendida.
-7. Sistema passa repassa o valor para o investidor e atualiza o saldo.
+7. Sistema repassa o valor para o investidor e atualiza o saldo.
 </pre>
 
 **Fluxo Alternativo**
