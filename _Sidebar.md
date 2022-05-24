@@ -9,7 +9,7 @@
   - [Diagrama de Casos de Uso](https://github.com/milenatteixeira/stockfei/wiki/Homebroker--%7C-Casos-de-Uso)
 
   ### Especificações
-  - [Especificação | UC001]()
+  - [Especificação | UC001](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001-Criar-Conta)
   - [Especificação | UC002]()
   
   ### Diagrama de Classe
