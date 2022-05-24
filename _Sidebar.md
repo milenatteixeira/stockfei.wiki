@@ -12,7 +12,7 @@
   - [Especificação | UC001](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC001-Criar-Conta)
   - [Especificação | UC002](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002-Realiza-teste-de-perfil)
   - [Especificação | UC003]()
-  - [Especificação | UC004]()
+  - [Especificação | UC004](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003-Realiza-saque)
   - [Especificação | UC005]()
   - [Especificação | UC006]()
   - [Especificação | UC007]()
