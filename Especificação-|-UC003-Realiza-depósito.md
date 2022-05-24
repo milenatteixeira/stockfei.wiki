@@ -34,6 +34,6 @@ Made by: Marcella Costa <br>
 
 **Fluxo de Exceção**
 <pre>
-2b. Sistema não exibe a página com os dados da conta corrente.
+2b. Sistema não exibe a página com os dados da conta corrente;
 2b1. Retorna ao passo 1 do fluxo principal.
 </pre>
