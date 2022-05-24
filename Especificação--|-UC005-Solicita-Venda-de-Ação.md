@@ -32,7 +32,6 @@ Made By: Marcella Costa <br>
 
 6b. Sistema avisa ao comprador que a ação dele não foi vendida por falta de match;
 6b1. Retorna ao passo 2 do fluxo principal.
-
 </pre>
 
 **Fluxo de Exceção**
