@@ -1,4 +1,3 @@
-Made by: Marcella Costa
 Made by: Marcella Costa <br>
 
 |  | Caso de Uso |
