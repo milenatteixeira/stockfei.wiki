@@ -3,11 +3,11 @@ Made by: Marcella Costa <br>
 |  | Caso de Uso |
 | ------ | ------ |
 | Identificador | UC001 |
-| Atores | Principal: Cliente|
+| Atores | Principal: Investidor|
 | Sumário | Realizar cadastro na corretora |
 | Complexidade | Baixa |
-| Pré-Condições | O sistema deve exibir o campo de cadastro para o cliente preencher com os dados |
-| Pós-Condições | O sistema deve armazenar as informações do cadastro do cliente |
+| Pré-Condições | O sistema deve exibir o campo de cadastro para o Investidor preencher com os dados |
+| Pós-Condições | O sistema deve armazenar as informações do cadastro do Investidor|
 | Ponto de Inclusão | UC002 - Realizar teste de perfil|
 | Ponto de Extensão | Não há |
 
@@ -16,18 +16,18 @@ Made by: Marcella Costa <br>
 
 **Fluxo Principal**
 <pre>
-1. O cliente entra no sistema;
+1. O Investidor entra no sistema;
 2. O sistema exibe o formulário de cadastro;
-3. O cliente preenche o formulário com as informações necessárias;
+3. O Investidor preenche o formulário com as informações necessárias;
 4. O sistema armazena essas informações;
 5. Sistema chama caso de uso UC002 para validar cadastro;
-6. Caso de uso retorna que o cliente é compatível;
-7. O sistema notifica o cliente que a conta foi criada com sucesso.
+6. Caso de uso retorna que o Investidor é compatível;
+7. O sistema notifica o Investidor que a conta foi criada com sucesso.
 </pre>
 
 **Fluxo Alternativo**
 <pre>
-6b. Caso de uso retorna que o cliente é incompatível;
+6b. Caso de uso retorna que o Investidor é incompatível;
 6b1. Sistema notifica que a conta não pode ser criada. 
 </pre>
 
