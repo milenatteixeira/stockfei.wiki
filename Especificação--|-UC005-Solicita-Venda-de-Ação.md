@@ -27,6 +27,9 @@ Made By: Marcella Costa <br>
 
 **Fluxo Alternativo**
 <pre>
+4b. Sistema não salva as informações por falta de informações e/ou informações erradas;
+4b1. Retorna ao passo 3 do fluxo principal.
+
 6b. Sistema avisa ao comprador que a ação dele não foi vendida por falta de match;
 6b1. Retorna ao passo 2 do fluxo principal.
 
