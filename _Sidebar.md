@@ -16,7 +16,7 @@
   - [Especificação | UC005](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o--%7C-UC005-Solicita-Venda-de-A%C3%A7%C3%A3o)
   - [Especificação | UC006](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006-Solicita-Compra-de-A%C3%A7%C3%A3o)
   - [Especificação | UC007](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007-Realiza-Relat%C3%B3rio-Individual-do-Cliente)
-  - [Especificação | UC008]()
+  - [Especificação | UC008](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC008-Realiza-Relat%C3%B3rio-Consolidado-do-Cliente)
 
   ### Diagrama de Classe
   - [Diagrama de Classe]()
