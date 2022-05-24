@@ -4,7 +4,7 @@
 | ------ | ------ |
 | Identificador | UC002 |
 | Atores | Principal: Market |
-| Sumário | Realiza a entrega das ações ao sistema |
+| Sumário | Realiza a entrega das ações ao Market |
 | Complexidade | Baixa |
 | Pré-Condições | O sistema deve disponibilizar as ações disponíveis para o Market |
 | Pós-Condições | O Market deve armazenar as informações das ações e disponibiliza-las nos pregões |
