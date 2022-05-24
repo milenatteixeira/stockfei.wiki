@@ -19,7 +19,7 @@
   - [Especificação | UC008](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC008-Realiza-Relat%C3%B3rio-Consolidado-do-Cliente)
 
   ### Diagrama de Classe
-  - [Diagrama de Classe]()
+  - [Diagrama de Classe](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Classes-%7C-Homebroker)
 
   ### Diagramas de Sequência
   - [Sequência | UC001]()
