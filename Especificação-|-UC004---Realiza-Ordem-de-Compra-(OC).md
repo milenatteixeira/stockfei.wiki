@@ -8,7 +8,7 @@
 | Complexidade | Média |
 | Pré-Condições | O Market deve enviar a ordem de compra solicitada pelo Investidor para que o sistema possa realizar |
 | Pós-Condições | O sistema deve informar ao Market que a ordem de compra foi realizada ou não |
-| Ponto de Inclusão | Não há |
+| Ponto de Inclusão | UC007 |
 | Ponto de Extensão | Não há |
 
 --------------------------
