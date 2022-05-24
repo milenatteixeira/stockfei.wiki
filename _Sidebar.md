@@ -54,7 +54,7 @@
 
   
   ### Diagrama de Classe
-  - [Diagrama de Classe]()
+  - [Diagrama de Classe](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Classe-%7C-DealBroker)
 
   ### Diagramas de Sequência
   - [Sequência | UC001 - Disponibiliza Ações]()
