@@ -14,7 +14,7 @@
   - [Especificação | UC003](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003-Realiza-dep%C3%B3sito)
   - [Especificação | UC004](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004-Realiza-saque)
   - [Especificação | UC005](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o--%7C-UC005-Solicita-Venda-de-A%C3%A7%C3%A3o)
-  - [Especificação | UC006]()
+  - [Especificação | UC006](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006-Solicita-Compra-de-A%C3%A7%C3%A3o)
   - [Especificação | UC007]()
   - [Especificação | UC008]()
 
