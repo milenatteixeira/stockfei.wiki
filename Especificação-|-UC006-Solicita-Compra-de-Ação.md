@@ -1,4 +1,4 @@
-Made By: Marcella Costa
+Feito por: [Marcella Costa](https://github.com/MarceCM) <br>
 
 |  | Caso de Uso |
 | ------ | ------ |
