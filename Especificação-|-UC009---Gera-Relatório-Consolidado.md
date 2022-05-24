@@ -34,8 +34,4 @@
 3b. Não é possível gerar o relatório
 1b1. O sistema informa ao administrador que não é possível gerar o relatório.
 1b2. Retorna ao passo 3 do fluxo principal.
-
-2b. UC007 não encontrado
-2b1. O sistema não consegue passar para o UC007 validar.
-2b2. Retorna ao passo 2 do fluxo principal.
 </pre>
