@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC008 |
+| Identificador | UC006 |
 | Atores | Principal: Market|
 | Sumário | O sistema fecha o pregão e fica indisponível para receber ordens de compra e venda |
 | Complexidade | Média |
