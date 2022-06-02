@@ -72,7 +72,6 @@
   - [Estados | Relatorio]()
   - [Estados | Consolidado]()
   - [Estados | Geral]()
-  - [Estados | Tipo]()
 
   ### Diagrama de Atividades
   - [Atividades | Ordem de Compra e Venda]()
