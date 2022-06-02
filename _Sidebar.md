@@ -26,8 +26,11 @@
   - [Sequência | UC002]()
 
   ### Diagramas de Estados
-  - [Estados | ]()
-  - [Estados | ]()
+  - [Estados | Ordem]()
+  - [Estados | Pregao]()
+  - [Estados | Pregao]()
+  - [Estados | Pregao]()
+  - [Estados | Pregao]()
 
   ### Diagrama de Atividades
   - [Atividades | ]()
