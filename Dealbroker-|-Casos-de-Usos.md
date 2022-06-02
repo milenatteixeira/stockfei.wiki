@@ -14,8 +14,7 @@
   * UC003 - Realiza Abertura do Pregão: funcionalidade na qual o sistema abrirá um pregão para que o market possa autorizar que os acionistas possam fazer suas negociações.
   * UC004 - Realiza Ordem de Compra (OC): funcionalidade na qual o sistema irá realizar a ordem de compra recebida do market.
   * UC005 - Realiza Ordem de Venda (OV): funcionalidade na qual o sistema irá realizar a ordem de venda recebida do market.
-  * UC006 - Compara OC com OV: funcionalidade na qual o sistema irá realizar combinações entre ordens de compra e ordens de venda compatíveis.
-  * UC007 - Realiza Fechamento do Pregão: funcionalidade na qual o sistema fechará o período do pregão vigente, fazendo com que não ocorram mais negociações.
-  * UC008 - Gera Relatório Consolidado: funcionalidade que o sistema extrairá todos as informações referentes a um pregão.
-  * UC009 - Gera Relatório Geral: funcionalidade que o sistema extrairá todos as informações referentes a 10 ou mais pregões.
+  * UC006 - Realiza Fechamento do Pregão: funcionalidade na qual o sistema fechará o período do pregão vigente, fazendo com que não ocorram mais negociações.
+  * UC007 - Gera Relatório Consolidado: funcionalidade que o sistema extrairá todos as informações referentes a um pregão.
+  * UC008 - Gera Relatório Geral: funcionalidade que o sistema extrairá todos as informações referentes a 10 ou mais pregões.
 </details>
