@@ -18,7 +18,7 @@
 <pre>
 1. O Market recebe uma ordem de compra de um investidor e envia para o sistema.
 2. O sistema armazena a ordem de compra e valida o usuário com o UC005.
-3. O UC005 verifica que não existe contas desse usuário em outros Markets
+3. O UC005 verifica que não existe contas desse usuário em outros Markets.
 4. O sistema valida a ordem de compra com o UC007.
 5. O UC007 verifique que existe uma ordem de venda que combina com a ordem de compra solicitada.
 4. O sistema informa ao Market que a ordem de compra foi realizada com sucesso.
