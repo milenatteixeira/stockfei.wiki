@@ -45,12 +45,11 @@
   - [Especificação | UC002 - Entrega Ações](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC002---Entrega-A%C3%A7%C3%B5es)
   - [Especificação | UC003 - Realiza Abertura do Pregão](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC003---Realiza-Abertura-do-Preg%C3%A3o)
   - [Especificação | UC004 - Realiza Ordem de Compra (OC)](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC004---Realiza-Ordem-de-Compra-(OC))
-  - [Especificação | UC005 - Valida Usuário](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC005---Valida-Usu%C3%A1rio)
-  - [Especificação | UC006 - Realiza Ordem de Venda (OV)](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006---Realiza-Ordem-de-Venda-(OV))
-  - [Especificação | UC007 - Compara OC com OV](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007---Compara-OC-com-OV)
-  - [Especificação | UC008 - Realiza Fechamento do Pregão](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC008--Realiza-Fechamento-do-Preg%C3%A3o)
-  - [Especificação | UC009 - Gera Relatório Consolidado](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC009---Gera-Relat%C3%B3rio-Consolidado)
-  - [Especificação | UC010 - Gera Relatório Geral](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC010---Gera-Relat%C3%B3rio-Geral)
+  - [Especificação | UC005 - Realiza Ordem de Venda (OV)](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC006---Realiza-Ordem-de-Venda-(OV))
+  - [Especificação | UC006 - Compara OC com OV](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007---Compara-OC-com-OV)
+  - [Especificação | UC007 - Realiza Fechamento do Pregão](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC008--Realiza-Fechamento-do-Preg%C3%A3o)
+  - [Especificação | UC008 - Gera Relatório Consolidado](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC009---Gera-Relat%C3%B3rio-Consolidado)
+  - [Especificação | UC009 - Gera Relatório Geral](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC010---Gera-Relat%C3%B3rio-Geral)
 
   
   ### Diagrama de Classe
@@ -61,12 +60,11 @@
   - [Sequência | UC002 - Entrega Ações]()
   - [Sequência | UC003 - Realiza Abertura do Pregão]()
   - [Sequência | UC004 - Realiza Ordem de Compra (OC)]()
-  - [Sequência | UC005 - Valida Usuário]()
-  - [Sequência | UC006 - Compara OC com OV]()
-  - [Sequência | UC007 - Realiza Ordem de Venda (OV)]()
-  - [Sequência | UC008 - Realiza Fechamento do Pregão]()
-  - [Sequência | UC009 - Gera Relatório Consolidado]()
-  - [Sequência | UC010 - Gera Relatório Geral]()
+  - [Sequência | UC005 - Compara OC com OV]()
+  - [Sequência | UC006 - Realiza Ordem de Venda (OV)]()
+  - [Sequência | UC007 - Realiza Fechamento do Pregão]()
+  - [Sequência | UC008 - Gera Relatório Consolidado]()
+  - [Sequência | UC009 - Gera Relatório Geral]()
 
   ### Diagramas de Estados
   - [Estados | Ordem]()
