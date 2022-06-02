@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC010 |
+| Identificador | UC008 |
 | Atores | Principal: Administrador|
 | Sumário | O administrador solicita um relatório geral uma quantidade de pregões para o sistema |
 | Complexidade | Média |
