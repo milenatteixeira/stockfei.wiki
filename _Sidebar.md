@@ -55,15 +55,14 @@
   - [Diagrama de Classe](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Classe-%7C-DealBroker)
 
   ### Diagramas de Sequência
-  - [Sequência | UC001 - Disponibiliza Ações]()
-  - [Sequência | UC002 - Entrega Ações]()
-  - [Sequência | UC003 - Realiza Abertura do Pregão]()
-  - [Sequência | UC004 - Realiza Ordem de Compra (OC)]()
-  - [Sequência | UC005 - Compara OC com OV]()
-  - [Sequência | UC006 - Realiza Ordem de Venda (OV)]()
-  - [Sequência | UC007 - Realiza Fechamento do Pregão]()
-  - [Sequência | UC008 - Gera Relatório Consolidado]()
-  - [Sequência | UC009 - Gera Relatório Geral]()
+  - [Sequência | UC001 - Disponibiliza Ações](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC001---Disponibiliza-A%C3%A7%C3%B5es)
+  - [Sequência | UC002 - Entrega Ações](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC002---Entrega-A%C3%A7%C3%B5es)
+  - [Sequência | UC003 - Realiza Abertura do Pregão](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC003---Realiza-Abertura-do-Preg%C3%A3o)
+  - [Sequência | UC004 - Realiza Ordem de Compra (OC)](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC004---Realiza-Ordem-de-Compra-(OC))
+  - [Sequência | UC005 - Realiza Ordem de Venda (OV)](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC005---Realiza-Ordem-de-Venda-(OV))
+  - [Sequência | UC006 - Realiza Fechamento do Pregão](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC006---Realiza-Fechamento-do-Preg%C3%A3o)
+  - [Sequência | UC007 - Gera Relatório Consolidado](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC007---Gera-Relat%C3%B3rio-Consolidado)
+  - [Sequência | UC008 - Gera Relatório Geral](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC008---Gera-Relat%C3%B3rio-Geral)
 
   ### Diagramas de Estados
   - [Estados | Ordem]()
