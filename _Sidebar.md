@@ -26,11 +26,8 @@
   - [Sequência | UC002]()
 
   ### Diagramas de Estados
-  - [Estados | Ordem]()
-  - [Estados | Pregao]()
-  - [Estados | Pregao]()
-  - [Estados | Pregao]()
-  - [Estados | Pregao]()
+  - [Estados | ]()
+  - [Estados | ]()
 
   ### Diagrama de Atividades
   - [Atividades | ]()
@@ -72,10 +69,18 @@
   - [Sequência | UC010 - Gera Relatório Geral]()
 
   ### Diagramas de Estados
-  - [Estados | ]()
-  - [Estados | ]()
+  - [Estados | Ordem]()
+  - [Estados | Pregao]()
+  - [Estados | Acao]()
+  - [Estados | Empresa]()
+  - [Estados | Market]()
+  - [Estados | Relatorio]()
+  - [Estados | Consolidado]()
+  - [Estados | Geral]()
+  - [Estados | Tipo]()
 
   ### Diagrama de Atividades
-  - [Atividades | ]()
-  - [Atividades | ]()
+  - [Atividades | Ordem de Compra e Venda]()
+  - [Atividades | Relatorio Consolidado]()
+
 </details>
