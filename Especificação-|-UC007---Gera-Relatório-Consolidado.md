@@ -2,7 +2,7 @@
 
 |  | Caso de Uso |
 | ------ | ------ |
-| Identificador | UC009 |
+| Identificador | UC007 |
 | Atores | Principal: Administrador|
 | Sumário | O administrador solicita um relatório consolidado do último pregão para o sistema |
 | Complexidade | Média |
