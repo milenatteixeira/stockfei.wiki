@@ -68,8 +68,6 @@
   - [Estados | Ordem]()
   - [Estados | Pregao]()
   - [Estados | Acao]()
-  - [Estados | Market]()
-  - [Estados | Relatorio]()
   - [Estados | Consolidado]()
   - [Estados | Geral]()
 
