@@ -25,7 +25,7 @@
   - [Sequência | UC001](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001)
   - [Sequência | UC002](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002)
   - [Sequência | UC003](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC003)
-  - [Sequência | UC004]()
+  - [Sequência | UC004](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC004)
   - [Sequência | UC005]()
   - [Sequência | UC006]()
   - [Sequência | UC007]()
