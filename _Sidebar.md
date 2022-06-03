@@ -78,7 +78,7 @@
   - [Estados | Geral](https://github.com/milenatteixeira/stockfei/wiki/Estados-%7C-Geral)
 
   ### Diagrama de Atividades
-  - [Atividades | Ordem de Compra e Venda]()
-  - [Atividades | Relatorio Consolidado]()
+  - [Atividades | Ordem de Compra e Venda](https://github.com/milenatteixeira/stockfei/wiki/Atividades-%7C-Ordem-de-Compra-e-Venda)
+  - [Atividades | Relatorio Consolidado](https://github.com/milenatteixeira/stockfei/wiki/Atividades-%7C-Relatorio-Consolidado)
 
 </details>
