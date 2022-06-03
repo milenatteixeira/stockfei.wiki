@@ -23,7 +23,13 @@
 
   ### Diagramas de Sequência
   - [Sequência | UC001](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001)
-  - [Sequência | UC002]()
+  - [Sequência | UC002](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC002)
+  - [Sequência | UC003]()
+  - [Sequência | UC004]()
+  - [Sequência | UC005]()
+  - [Sequência | UC006]()
+  - [Sequência | UC007]()
+  - [Sequência | UC008]()
 
   ### Diagramas de Estados
   - [Estados | ]()
