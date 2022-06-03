@@ -65,11 +65,11 @@
   - [Sequência | UC008 - Gera Relatório Geral](https://github.com/milenatteixeira/stockfei/wiki/Sequ%C3%AAncia-%7C-UC008---Gera-Relat%C3%B3rio-Geral)
 
   ### Diagramas de Estados
-  - [Estados | Ordem]()
-  - [Estados | Pregao]()
-  - [Estados | Acao]()
-  - [Estados | Consolidado]()
-  - [Estados | Geral]()
+  - [Estados | Ordem](https://github.com/milenatteixeira/stockfei/wiki/Estados-%7C-Ordem)
+  - [Estados | Pregao](https://github.com/milenatteixeira/stockfei/wiki/Estados-%7C-Pregao)
+  - [Estados | Acao](https://github.com/milenatteixeira/stockfei/wiki/Estados-%7C-Acao)
+  - [Estados | Consolidado](https://github.com/milenatteixeira/stockfei/wiki/Estados-%7C-Consolidado)
+  - [Estados | Geral](https://github.com/milenatteixeira/stockfei/wiki/Estados-%7C-Geral)
 
   ### Diagrama de Atividades
   - [Atividades | Ordem de Compra e Venda]()
