@@ -12,8 +12,6 @@
   - [Especificação | UC007](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC007-Realiza-Relat%C3%B3rio-Individual-do-Cliente)
   - [Especificação | UC008](https://github.com/milenatteixeira/stockfei/wiki/Especifica%C3%A7%C3%A3o-%7C-UC008-Realiza-Relat%C3%B3rio-Consolidado-do-Cliente)
 
-  ### Diagrama de Classe
-  - [Diagrama de Classe](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Classes-%7C-Homebroker)
 
   ### Diagramas de Sequência
   - [Sequência | UC001](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001)
@@ -24,11 +22,3 @@
   - [Sequência | UC006](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC006)
   - [Sequência | UC007](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC007)
   - [Sequência | UC008](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC008)
-
-  ### Diagramas de Estados
-  - [Estados | ]()
-  - [Estados | ]()
-
-  ### Diagrama de Atividades
-  - [Atividades | ]()
-  - [Atividades | ]()
