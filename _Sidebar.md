@@ -22,7 +22,7 @@
   - [Diagrama de Classe](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Classes-%7C-Homebroker)
 
   ### Diagramas de Sequência
-  - [Sequência | UC001]()
+  - [Sequência | UC001](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC001)
   - [Sequência | UC002]()
 
   ### Diagramas de Estados
