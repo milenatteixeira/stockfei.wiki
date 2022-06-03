@@ -28,8 +28,8 @@
   - [Sequência | UC004](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC004)
   - [Sequência | UC005](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC005)
   - [Sequência | UC006](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC006)
-  - [Sequência | UC007]()
-  - [Sequência | UC008]()
+  - [Sequência | UC007](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC007)
+  - [Sequência | UC008](https://github.com/milenatteixeira/stockfei/wiki/Diagrama-de-Sequ%C3%AAncia-%7C-UC008)
 
   ### Diagramas de Estados
   - [Estados | ]()
