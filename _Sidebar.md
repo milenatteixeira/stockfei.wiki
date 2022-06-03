@@ -40,9 +40,4 @@
   - [Atividades | ]()
 </details>
 
-<details>
-  <summary>DealBroker</summary>
-  
-  
-
-</details>
+[Dealbroker](https://github.com/milenatteixeira/stockfei/wiki/Dealbroker)
