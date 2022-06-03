@@ -18,7 +18,7 @@ Feito por: [Marcella Costa](https://github.com/MarceCM) <br>
 <pre>
 1. Administração solicita informações para o sistema sobre o investidor;
 2. Sistema repassa as informações para a administração;
-3. Administração realiza o relatório individual contendo com todos os ativos em posse dos seus clientes no
+3. Administração realiza o relatório consolidado contendo com todos os ativos em posse dos seus clientes no
 encerramento do pregão.;
 4. Administração repassa esse relatório para o Dealbroker;
 </pre>
